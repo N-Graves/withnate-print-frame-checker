@@ -9,6 +9,25 @@ as a thumbnail.
 
 MIT licensed.
 
+## Try it
+
+The live version runs at [withnate.co.uk/tools/print-frame-checker](https://withnate.co.uk/tools/print-frame-checker/). Nothing is uploaded: the file stays in your browser.
+
+## Run it locally
+
+Needs Node.js 20 or newer and git.
+
+```bash
+git clone https://github.com/N-Graves/withnate-print-frame-checker.git
+cd withnate-print-frame-checker
+npm ci
+npm run demo
+```
+
+Then open http://localhost:4173/demo/ . The demo page is `demo/index.html`, served with the freshly built files from `dist/`.
+
+To use it on your own site, run `npm run build`, copy the contents of `dist/` to your site, and add the markup described under Integration below.
+
 ## Why this rather than another DPI converter
 
 The existing tools split the question in three and answer none of it fully. Print-size calculators
@@ -119,6 +138,16 @@ exist. What is left is the DOM, and the rule is mechanical rather than a matter 
   viewing-distance rules of thumb, and they are labelled as such on the page rather than presented
   as a specification.
 
+## Commands
+
+| Command | What it does |
+|---|---|
+| `npm run build` | Build into `dist/` |
+| `npm run test` | Run the tests |
+| `npm run lint` | Type-check (`tsc --noEmit`) |
+| `npm run smoke` | Build, then run the smoke check against the built output |
+| `npm run demo` | Build, then serve the demo page locally |
+
 ## Testing
 
 ```bash
@@ -137,6 +166,10 @@ those fail at runtime with nothing in the console, so a unit test cannot catch t
 ## Built on
 
 [`@nasdigitaluk/withnate-tool-core`](https://github.com/N-Graves/withnate-tool-core).
+
+## Contributing and security
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report a problem or send a change, and [SECURITY.md](SECURITY.md) for reporting a vulnerability privately. Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## Licence
 
