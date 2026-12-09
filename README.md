@@ -1,5 +1,7 @@
 # withnate-print-frame-checker
 
+[![CI](https://github.com/N-Graves/withnate-print-frame-checker/actions/workflows/ci.yml/badge.svg)](https://github.com/N-Graves/withnate-print-frame-checker/actions/workflows/ci.yml)
+
 Drop an image in and find out how big you can actually print it, which UK frames it fits, and how
 much mount border you need — in one answer rather than three separate calculators.
 
